@@ -27,7 +27,7 @@ My long-term goal is to pursue a **PhD in Materials Science or a related field**
 - `web-development` — HTML, CSS, and JavaScript projects  
 - `computer-science-notes` — My notes on CS concepts, algorithms, and problem-solving  
 - `data-analysis` — Projects integrating Python, Go, and JavaScript for analyzing data  
-- `experiments` — Personal experiments, ideas, and learning playground  
+- `experiments/projects` — Personal experiments,projects,ideas,and learning playground  
 
 ---
 
